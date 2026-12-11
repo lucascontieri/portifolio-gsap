@@ -1,0 +1,228 @@
+@font-face {
+    font-family: Product Sans B;
+    src: url(./fonts/Product\ Sans\ Bold.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Product Sans B;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body::-webkit-scrollbar{
+    display: none;
+}
+
+#main{
+    width: 100%;
+    height: 100vh;
+    background: gray;
+}
+
+.nav-container {
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 10vh;
+    z-index: 99; /*Força o conteúdo a ficar por cima de todas as camadas do site*/
+}
+
+.nav-container a{
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+}
+
+.nav-menu{
+    display: flex;
+    gap: 50px;
+}
+
+.nav-container img{
+  width: 25px;
+  height: 25px;
+  object-fit: cover; /*Manter proporção da img independentemente do tamanho*/
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(150deg, rgb(2, 3, 95), rgb(218, 213, 213));
+}
+
+.hero h1{
+    font-size: 8vw;
+    color: #ffffff;
+}
+
+#tablet{
+    position: absolute;
+    width: 45%;
+    z-index: 2;
+}
+
+#duke-java{
+    position: absolute;
+    width: 15%;
+    top: 20%;
+    left: 33.8%;
+    z-index: 2;
+}
+
+#smartphone{
+    position: absolute;
+    width: 22%;
+    z-index: 3;
+    top: 35%;
+    right: 32%;
+}
+
+#profile{
+    top: 10%;
+    left: 0%;
+    width: 10%;
+    position: absolute;
+}
+
+#ia{
+    position: absolute;
+    top: 70%;
+    left: 80%;
+    width: 10%;
+}
+
+#duke{
+    position: absolute;
+    width: 5%;
+    top: 10%;
+    right: 0%;
+}
+
+/*Editando a segunda seção do meu portifólio*/
+.two{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background: #F5F5F7;
+}
+
+.left-side, .right-side{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5vh;
+    width: 50%;
+    height: 100%;
+}
+
+.left-side svg{
+    margin-top: 50vh;
+    width: 65%;
+    transform: rotate(12deg);
+}
+
+.right-side h2{
+    color: rgb(15, 14, 14);
+    font-size: 5vw;
+}
+
+.right-side p{
+    color: rgb(15, 14, 14);
+    font-size: 1vw;
+    width: 75%;
+}
+
+/* Estilizando a terceira seção */
+
+.three{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(150deg, rgb(2, 3, 95), rgb(218, 213, 213));
+    gap: 5vh;
+}
+
+.card{
+    position: relative;
+    display: flex;
+    background: white;
+    align-items: center;
+    width: 25vw;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2vh;
+    height: 70vh;
+    margin-top: 10vh;
+    border-radius: 24px;
+}
+
+.card h3{
+    margin-top: 40vh;
+    font-size: 3vw;
+    color: black;
+}
+
+.card-button {
+  position: relative;
+  z-index: 10;
+    display: inline-block;
+  padding: 1vw 2vw;
+  border: none;
+  border-radius: 48px;
+  background-color: rgb(15, 230, 183);
+  color: #fff;
+  font-size: 1vw;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-button:hover {
+  transform: translateY(-8px) scale(1.12);
+  background-color: #084fbd;
+  box-shadow: 0 12px 26px rgb(0 0 0 / 40%);
+}
+
+.card-button:focus-visible {
+  outline: 3px solid #0f67fe;
+  outline-offset: 4px;
+}
+
+#denna{
+    position: absolute;
+    top: 40%;
+    width: 60%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+#chatbot{
+    position: absolute;
+    top: 35%;
+    width: 60%;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+
+.badge{
+    position: absolute;
+    top: -30%;
+    left: 50%;
+    width: 50vw;
+    transform: translate(-50%, 0%);
+}
